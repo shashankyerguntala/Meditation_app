@@ -21,18 +21,6 @@ class MusicDataSources {
       artist: "Mohit Chauhan",
       url: "assets/music/Dooriyan.mp3",
     ),
-    SongEntity(
-      id: 4,
-      title: "Attack on Titan Theme",
-      artist: "Hiroyuki Sawano",
-      url: "assets/music/AttackOnTitan.mp3",
-    ),
-    SongEntity(
-      id: 5,
-      title: "River Flows in You",
-      artist: "Yiruma",
-      url: "assets/music/RiverFlowsInYou.mp3",
-    ),
   ];
 }
 
